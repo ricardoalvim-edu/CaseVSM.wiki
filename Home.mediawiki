@@ -1,0 +1,7 @@
+Seja bem-vindo a Documentação do Projeto Case VSM como parte da avaliação da VSM Informática de Assis para vagas na área de Desenvolvimento.
+
+A documentação do produto divide-se:
+* [[Tecnologias utilizadas]]
+* [[Diagrama de Banco de Dados]]
+* [[Diagrama de Caso de Uso]]
+* [[Diagrama de Classes]]
