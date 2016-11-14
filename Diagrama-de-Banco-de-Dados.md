@@ -1,0 +1,1 @@
+![Diagrama de Banco de Dados da Aplicação](https://raw.githubusercontent.com/ricardoalvim-edu/CaseVSM/master/DatabaseDiagram.png?token=ANNjuwCVF1mbBxoZGfEGqL5VwJ7gTEOjks5YMyi1wA%3D%3D)
