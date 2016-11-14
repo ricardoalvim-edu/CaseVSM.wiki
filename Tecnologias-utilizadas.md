@@ -6,3 +6,4 @@ Tecnologias utilizadas:
 * Eclipse Link/JPA como ORM de integração do modelo relacional para o orientado a objeto
 * JSP para a camada de View
 * Bootstrap na interface gráfica
+* Glasfish como Servidor de Aplicação
