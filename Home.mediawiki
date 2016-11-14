@@ -3,5 +3,3 @@ Seja bem-vindo a Documentação do Projeto Case VSM como parte da avaliação da
 A documentação do produto divide-se:
 * [[Tecnologias utilizadas]]
 * [[Diagrama de Banco de Dados]]
-* [[Diagrama de Caso de Uso]]
-* [[Diagrama de Classes]]
